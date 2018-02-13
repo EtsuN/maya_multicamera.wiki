@@ -1,5 +1,3 @@
-Welcome to the maya_multicamera wiki! This is a sub-project of the Maya Archaeology Project under UC San Diego's Engineers for Exploration research program. The repository for the Maya Archaeology Project will be [here](https://github.com/UCSD-E4E/maya-archaeology).
-
 We are going to model archaeological tunnels with two cameras and a simultaneous localization and mapping (SLAM) algorithm. By archiving these ancient sites, we will not only be able to study the past but preserve a society’s delicate history for the future. A dual-camera system will improve the current working one by adding robustness and improving accuracy. 
 
 ## **Constraints, Risk and Feasibility**
