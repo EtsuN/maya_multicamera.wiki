@@ -1,3 +1,5 @@
-Welcome to the maya_multicamera wiki! This is a sub-project of the Maya Archaeology Project under UC San Diego's Engineers for Exploration research program. The repository for the Maya Archaeology Project will be [here](https://github.com/UCSD-E4E/maya-archaeology).
+Welcome to the maya_multicamera wiki! This is a sub-project of the Maya Archaeology Project under UC San Diego's Engineers for Exploration research program. The repository for the master Maya Archaeology Project will be [here](https://github.com/UCSD-E4E/maya-archaeology).
 
-# Project Background
+# Abstract
+
+Archaeologists have been studying the buried Maya temples for many years through excavating tunnels around the temples. However, there are various issues with the hand-drawn documentation of the tunnels such as that it is time-consuming and hard to correctly capture the complex temple structures. To tackle this problem, this project works on creating a system to generate 3D models of the tunnels that can accurately document the temple structures within a reasonable amount of time. Originally, the team was developing a system using single camera to record the tunnel excavation. However, there are problems in accuracy of the generated 3D model due to the system’s likeliness to lose track of itself while recording. We propose a dual-camera system that can solve this problem by increasing the accuracy of the generated 3D model through its wider field of view. Furthermore, the two cameras will reduce the problem of losing track. 
